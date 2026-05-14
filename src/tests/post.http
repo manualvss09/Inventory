@@ -1,0 +1,12 @@
+POST http://localhost:3000/api/produtos
+Content-Type: application/json
+
+{
+    "nome": "Sela",
+    "quantidade": 5,
+    "price": 299.99
+}
+
+###
+
+GET http://localhost:3000/api/produtos
